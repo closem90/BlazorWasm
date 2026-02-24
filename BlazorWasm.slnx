@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/web/">
+    <Project Path="web/BlazorWasm.Shared/BlazorWasm.Shared.csproj" />
+  </Folder>
+  <Folder Name="/web/BlazorWasm.WebApp/">
+    <Project Path="web/BlazorWasm.WebApp/BlazorWasm.WebApp.Client/BlazorWasm.WebApp.Client.csproj" />
+    <Project Path="web/BlazorWasm.WebApp/BlazorWasm.WebApp/BlazorWasm.WebApp.csproj" />
+  </Folder>
+</Solution>

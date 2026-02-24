@@ -1,1 +1,3 @@
 # BlazorWasm
+
+dot
